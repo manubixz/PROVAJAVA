@@ -7,7 +7,7 @@ public class Arbitro extends Pessoa {
    private String codigo;
    
    public Arbitro(UUID id, String nome, String cpf, Boolean fifa, String codigo) {
-    super(id, nome, cpf);
+    super (id, nome, cpf);
     this.fifa = fifa;
     this.codigo = codigo;
    }
