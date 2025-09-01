@@ -9,7 +9,7 @@
 		<properties>
 			<!-- Local DB -->
 			<property name="jakarta.persistence.jdbc.url"
-				value="jdbc:mysql://localhost:3307/nomedb?useSSL=false&amp;allowPublicKeyRetrieval=true" /> 
+				value="jdbc:mysql://localhost:3307/appdb?useSSL=false&amp;allowPublicKeyRetrieval=true" /> 
 			<!-- Driver DB -->
 			<property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver" />
 			<!-- Usuário DB -->
